@@ -1,0 +1,56 @@
+[
+  {
+    "id": "rev1",
+    "productId": "1",
+    "userId": "user1",
+    "userName": "Sarah M.",
+    "rating": 5,
+    "comment": "Absolutely love this blanket! So soft and warm. Perfect for winter.",
+    "date": "2024-10-15T10:20:00Z"
+  },
+  {
+    "id": "rev2",
+    "productId": "1",
+    "userId": "user2",
+    "userName": "John D.",
+    "rating": 4,
+    "comment": "Great quality but took a while to arrive. Worth the wait though.",
+    "date": "2024-10-20T14:30:00Z"
+  },
+  {
+    "id": "rev3",
+    "productId": "2",
+    "userId": "user3",
+    "userName": "Emma L.",
+    "rating": 5,
+    "comment": "My daughter loves this bunny! So adorable and well-made.",
+    "date": "2024-10-18T09:15:00Z"
+  },
+  {
+    "id": "rev4",
+    "productId": "2",
+    "userId": "user4",
+    "userName": "Michael P.",
+    "rating": 5,
+    "comment": "Perfect amigurumi! Adding to my collection.",
+    "date": "2024-10-22T16:45:00Z"
+  },
+  {
+    "id": "rev5",
+    "productId": "3",
+    "userId": "user5",
+    "userName": "Lisa K.",
+    "rating": 4,
+    "comment": "Warm and stylish. Fits perfectly!",
+    "date": "2024-10-25T11:30:00Z"
+  },
+  {
+    "id": "rev6",
+    "productId": "4",
+    "userId": "user6",
+    "userName": "David R.",
+    "rating": 5,
+    "comment": "Amazing beanie! Love the pattern and colors.",
+    "date": "2024-10-28T13:00:00Z"
+  }
+]

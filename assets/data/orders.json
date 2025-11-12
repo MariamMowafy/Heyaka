@@ -1,0 +1,108 @@
+[
+  {
+    "id": "ORD001",
+    "userId": "user1",
+    "items": [
+      {
+        "productId": "1",
+        "productName": "Cozy Winter Blanket",
+        "quantity": 1,
+        "price": 45.99,
+        "color": "cream",
+        "size": "medium"
+      }
+    ],
+    "total": 45.99,
+    "status": "delivered",
+    "shippingAddress": "123 Main St, Springfield, IL 62701",
+    "createdDate": "2024-11-01T10:30:00Z",
+    "deliveryDate": "2024-11-05T14:20:00Z"
+  },
+  {
+    "id": "ORD002",
+    "userId": "user2",
+    "items": [
+      {
+        "productId": "2",
+        "productName": "Amigurumi Stuffed Bunny",
+        "quantity": 2,
+        "price": 18.99,
+        "color": "white"
+      },
+      {
+        "productId": "3",
+        "productName": "Wool Gloves",
+        "quantity": 1,
+        "price": 22.50,
+        "color": "black",
+        "size": "medium"
+      }
+    ],
+    "total": 61.48,
+    "status": "processing",
+    "shippingAddress": "456 Oak Ave, Chicago, IL 60601",
+    "createdDate": "2024-11-08T15:45:00Z"
+  },
+  {
+    "id": "ORD003",
+    "userId": "user1",
+    "items": [
+      {
+        "productId": "4",
+        "productName": "Beanie Hat Collection",
+        "quantity": 3,
+        "price": 28.00,
+        "color": "blue"
+      }
+    ],
+    "total": 84.00,
+    "status": "shipped",
+    "shippingAddress": "123 Main St, Springfield, IL 62701",
+    "createdDate": "2024-11-06T09:15:00Z",
+    "shippedDate": "2024-11-07T16:30:00Z"
+  },
+  {
+    "id": "ORD004",
+    "userId": "user3",
+    "items": [
+      {
+        "productId": "5",
+        "productName": "Baby Booties",
+        "quantity": 2,
+        "price": 15.99,
+        "color": "pink",
+        "size": "0-3 months"
+      }
+    ],
+    "total": 31.98,
+    "status": "pending",
+    "shippingAddress": "789 Elm St, Boston, MA 02101",
+    "createdDate": "2024-11-10T11:20:00Z"
+  },
+  {
+    "id": "ORD005",
+    "userId": "user2",
+    "items": [
+      {
+        "productId": "6",
+        "productName": "Summer Beach Shawl",
+        "quantity": 1,
+        "price": 32.99,
+        "color": "turquoise",
+        "size": "large"
+      },
+      {
+        "productId": "7",
+        "productName": "Amigurumi Octopus",
+        "quantity": 1,
+        "price": 24.99,
+        "color": "purple"
+      }
+    ],
+    "total": 57.98,
+    "status": "delivered",
+    "shippingAddress": "456 Oak Ave, Chicago, IL 60601",
+    "createdDate": "2024-10-28T08:45:00Z",
+    "deliveryDate": "2024-11-02T13:15:00Z"
+  }
+]
